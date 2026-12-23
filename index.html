@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10091b">
+<title>Sircle Kanjut — Open Recruitment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0711;--panel:#171020;--panel2:#21162e;--purple:#a855f7;--pink:#d946ef;--text:#f8f3ff;--muted:#b7a9c8;--line:rgba(207,166,255,.17)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#71349a44,transparent 48%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif}body:before,body:after{content:"";position:fixed;width:330px;height:330px;border-radius:50%;filter:blur(105px);opacity:.13;pointer-events:none;z-index:-1}body:before{background:#922be8;top:20%;left:-230px}body:after{background:#d946ef;right:-240px;bottom:0}
+.wrap{width:min(100% - 32px,900px);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}.brand{display:flex;align-items:center;gap:11px;font-size:12px;font-weight:800;letter-spacing:.12em}.mark{width:40px;height:40px;border:1px solid #bd75ff;border-radius:12px;display:grid;place-items:center;font-family:Orbitron;background:#32194b;color:#e7c6ff;box-shadow:0 0 22px #a855f755}.pill{border:1px solid #593879;border-radius:99px;padding:8px 12px;color:#d9b9f5;font-size:10px;font-weight:800;letter-spacing:.1em}.dot{display:inline-block;width:7px;height:7px;background:#42e59a;border-radius:50%;margin-right:7px;box-shadow:0 0 10px #42e59a}
+.hero{text-align:center;padding:55px 0 32px;animation:rise .7s both}.eyebrow{font-size:10px;letter-spacing:.34em;color:#c58bfa;font-weight:800}.hero h1{font:800 clamp(32px,8vw,62px)/1.15 Orbitron;margin:17px 0;text-shadow:0 0 28px #a855f755}.hero h1 span{display:block;color:#c084fc}.hero p{color:var(--muted);font-size:14px;line-height:1.8;max-width:520px;margin:auto}.divider{height:1px;background:linear-gradient(90deg,transparent,#9b5bd7,transparent);margin:25px 0 30px}
+.card{background:linear-gradient(145deg,#1f152df5,#110c1af7);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 18px 70px #0007,0 0 38px #8b35c51a;margin-bottom:20px;animation:rise .8s .1s both}.head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:22px}.head h2{font:700 18px Orbitron;margin:0 0 8px}.muted{color:var(--muted);font-size:12px}.tag{font-size:9px;letter-spacing:.12em;color:#d8b4fe;border:1px solid #7544a0;border-radius:7px;padding:7px 9px;white-space:nowrap}
+.field{margin:17px 0}.field label{display:block;font-size:10px;letter-spacing:.12em;font-weight:800;color:#e8d9f8;margin-bottom:8px}.field input,.field select{width:100%;padding:14px;border:1px solid #3b2b4d;border-radius:11px;background:#100b18;color:white;font:14px "DM Sans";outline:none}.field input:focus,.field select:focus{border-color:#b56af2;box-shadow:0 0 0 3px #a855f722}.field input::placeholder{color:#786b86}
+button,.btn{border:0;border-radius:10px;padding:13px 16px;background:linear-gradient(100deg,#7e22ce,#a855f7 55%,#c026d3);color:white;font:800 11px "DM Sans";letter-spacing:.1em;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}button:hover,.btn:hover{filter:brightness(1.12)}button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#2b1c3b;border:1px solid #654184}.danger{background:#501c31;border:1px solid #8b3454}.success{background:#16432f;border:1px solid #26724d}.wide{width:100%;margin-top:8px}
+.notice{display:none;padding:12px 14px;border-radius:10px;margin-top:14px;font-size:12px;line-height:1.5}.notice.show{display:block}.ok{background:#123326;border:1px solid #246747;color:#b9f7d4}.err{background:#3a1724;border:1px solid #81334d;color:#ffd0dc}
+.hidden{display:none!important}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat{background:#100b18;border:1px solid var(--line);border-radius:12px;padding:13px}.stat b{display:block;font:700 22px Orbitron;color:#d8b4fe}.stat span{font-size:10px;color:var(--muted)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;min-width:680px;font-size:12px}th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{color:#d9b9f5;background:#21162e;font-size:10px;letter-spacing:.08em}td{color:#e9def3}td a{color:#d8a9ff;overflow-wrap:anywhere}.status{display:inline-block;border-radius:20px;padding:5px 8px;font-size:9px;font-weight:800}.pending{background:#493519;color:#ffd68a}.accepted{background:#16432f;color:#a9f5c7}.rejected{background:#501c31;color:#ffc0d1}.row-actions{display:flex;gap:5px;flex-wrap:wrap}.row-actions button{font-size:9px;padding:7px 8px}
+footer{text-align:center;color:#786b86;font-size:10px;letter-spacing:.08em;padding:24px 0 36px}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}@media(max-width:560px){.nav{padding:17px 0}.brand{font-size:10px}.pill{font-size:9px}.hero{padding-top:42px}.head{display:block}.tag{display:inline-block;margin-top:12px}.stats{gap:6px}.stat{padding:10px}.stat b{font-size:18px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><div class="brand"><div class="mark">SK</div>SIRCLE KANJUT</div><div class="pill"><span class="dot"></span>RECRUITMENT OPEN</div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">OFFICIAL COMMUNITY</div><h1>OPEN <span>RECRUITMENT</span></h1><p>Show your creativity. Bring your own style. Become part of <b>Sircle Kanjut</b>.</p><div class="divider"></div></section>
+<section class="card" id="applyCard">
+<div class="head"><div><h2>REGISTRATION FORM</h2><div class="muted">Lengkapi data berikut untuk bergabung.</div></div><div class="tag">JOIN THE TEAM</div></div>
+<form id="applyForm">
+<div class="field"><label for="fullName">NAMA CALON MEMBER</label><input id="fullName" maxlength="60" required placeholder="Masukkan nama kamu"></div>
+<div class="field"><label for="username">USERNAME TIKTOK</label><input id="username" maxlength="40" required placeholder="@username"></div>
+<div class="field"><label for="videoUrl">LINK VIDEO TIKTOK HASIL EDITING</label><input id="videoUrl" type="url" maxlength="500" required placeholder="https://www.tiktok.com/@username/video/..."></div>
+<button class="wide" id="applyBtn" type="submit">SUBMIT REGISTRATION ↗</button><div class="notice" id="applyNotice" role="status" aria-live="polite"></div>
+</form></section>
+
+<section class="card" id="adminLoginCard">
+<div class="head"><div><h2>ADMIN ACCESS</h2><div class="muted">Login khusus pengelola recruitment.</div></div><div class="tag">RESTRICTED</div></div>
+<form id="loginForm">
+<div class="field"><label for="email">EMAIL ADMIN</label><input id="email" type="email" autocomplete="username" required placeholder="admin@email.com"></div>
+<div class="field"><label for="password">PASSWORD</label><input id="password" type="password" autocomplete="current-password" required placeholder="Password admin"></div>
+<button class="wide" id="loginBtn" type="submit">LOGIN ADMIN</button><div class="notice" id="loginNotice" role="status"></div>
+</form></section>
+
+<section class="card hidden" id="dashboard">
+<div class="head"><div><h2>ADMIN DASHBOARD</h2><div class="muted" id="adminIdentity">Kelola pendaftar Sircle Kanjut.</div></div><button class="secondary" id="logoutBtn">LOGOUT</button></div>
+<div class="stats"><div class="stat"><b id="totalCount">0</b><span>TOTAL</span></div><div class="stat"><b id="acceptedCount">0</b><span>DITERIMA</span></div><div class="stat"><b id="rejectedCount">0</b><span>DITOLAK</span></div></div>
+<div class="toolbar"><button id="refreshBtn" class="secondary">↻ REFRESH</button><button id="exportBtn" class="secondary">↓ EXPORT CSV</button></div>
+<div class="field"><label for="filterStatus">FILTER STATUS</label><select id="filterStatus"><option value="all">Semua pendaftar</option><option value="pending">Menunggu</option><option value="accepted">Diterima</option><option value="rejected">Ditolak</option></select></div>
+<div class="table-wrap"><table><thead><tr><th>WAKTU</th><th>NAMA / TIKTOK</th><th>VIDEO</th><th>STATUS</th><th>AKSI</th></tr></thead><tbody id="applicantRows"><tr><td colspan="5">Memuat data...</td></tr></tbody></table></div>
+<div class="notice" id="adminNotice" role="status"></div>
+</section>
+</main>
+<footer class="wrap">© <span id="year"></span> SIRCLE KANJUT · OFFICIAL RECRUITMENT</footer>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import { getAuth, signInWithEmailAndPassword, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+import { getFirestore, collection, addDoc, serverTimestamp, query, orderBy, onSnapshot, doc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+// 1) Ganti dengan konfigurasi aplikasi Firebase milikmu.
+const firebaseConfig = {
+  apiKey: "ISI_API_KEY",
+  authDomain: "ISI_PROJECT_ID.firebaseapp.com",
+  projectId: "ISI_PROJECT_ID",
+  storageBucket: "ISI_PROJECT_ID.appspot.com",
+  messagingSenderId: "ISI_MESSAGING_SENDER_ID",
+  appId: "ISI_APP_ID"
+};
+// 2) Isi UID akun admin Firebase Authentication. Bukan email.
+const ADMIN_UID = "ISI_UID_ADMIN";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const $ = id => document.getElementById(id);
+$("year").textContent = new Date().getFullYear();
+let allApplicants = [];
+let unsubscribeApplicants = null;
+
+function notice(id, message, good=false) {
+  const el=$(id); el.textContent=message; el.className="notice show "+(good?"ok":"err");
+}
+function isTikTokLink(value) {
+  try { const u=new URL(value); return ["tiktok.com","www.tiktok.com","m.tiktok.com","vm.tiktok.com"].includes(u.hostname); }
+  catch { return false; }
+}
+$("applyForm").addEventListener("submit", async e=>{
+  e.preventDefault();
+  const btn=$("applyBtn"); btn.disabled=true; btn.textContent="MENGIRIM...";
+  const name=$("fullName").value.trim();
+  const username=$("username").value.trim().replace(/^@/,"");
+  const videoUrl=$("videoUrl").value.trim();
+  try {
+    if (!name || !username || !videoUrl) throw new Error("Semua kolom wajib diisi.");
+    if (!isTikTokLink(videoUrl)) throw new Error("Gunakan link video TikTok yang valid.");
+    await addDoc(collection(db,"applicants"), {
+      name, username, videoUrl, status:"pending", createdAt:serverTimestamp()
+    });
+    $("applyForm").reset();
+    notice("applyNotice","Pendaftaran berhasil dikirim! Terima kasih sudah mendaftar Sircle Kanjut.",true);
+  } catch(err) {
+    console.error(err);
+    notice("applyNotice",err.code==="permission-denied"?"Pendaftaran belum diizinkan. Periksa Firestore Security Rules.":(err.message||"Gagal mengirim pendaftaran."));
+  } finally { btn.disabled=false; btn.textContent="SUBMIT REGISTRATION ↗"; }
+});
+
+$("loginForm").addEventListener("submit",async e=>{
+  e.preventDefault(); const btn=$("loginBtn"); btn.disabled=true;
+  try { await signInWithEmailAndPassword(auth,$("email").value.trim(),$("password").value); }
+  catch(err) { notice("loginNotice","Login gagal. Periksa email, password, dan pengaturan Firebase Authentication."); console.error(err); }
+  finally { btn.disabled=false; }
+});
+
+onAuthStateChanged(auth,user=>{
+  const isAdmin=!!user && user.uid===ADMIN_UID;
+  $("dashboard").classList.toggle("hidden",!isAdmin);
+  $("adminLoginCard").classList.toggle("hidden",isAdmin);
+  if (user && !isAdmin) {
+    signOut(auth);
+    notice("loginNotice","Akun ini bukan admin yang diizinkan.");
+  }
+  if (isAdmin) {
+    $("adminIdentity").textContent="Login sebagai "+user.email;
+    startApplicantListener();
+  } else {
+    if (unsubscribeApplicants) unsubscribeApplicants();
+    unsubscribeApplicants=null; allApplicants=[];
+  }
+});
+
+function startApplicantListener() {
+  if (unsubscribeApplicants) unsubscribeApplicants();
+  const q=query(collection(db,"applicants"),orderBy("createdAt","desc"));
+  unsubscribeApplicants=onSnapshot(q,snap=>{
+    allApplicants=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderApplicants();
+  },err=>{ console.error(err); notice("adminNotice","Tidak dapat memuat data. Periksa Firestore Rules."); });
+}
+function renderApplicants() {
+  const filter=$("filterStatus").value;
+  const rows=allApplicants.filter(x=>filter==="all"||x.status===filter);
+  $("totalCount").textContent=allApplicants.length;
+  $("acceptedCount").textContent=allApplicants.filter(x=>x.status==="accepted").length;
+  $("rejectedCount").textContent=allApplicants.filter(x=>x.status==="rejected").length;
+  const body=$("applicantRows"); body.replaceChildren();
+  if (!rows.length) { const tr=document.createElement("tr"),td=document.createElement("td");td.colSpan=5;td.textContent="Belum ada pendaftar untuk filter ini.";tr.append(td);body.append(tr);return; }
+  for (const item of rows) {
+    const tr=document.createElement("tr");
+    const date=item.createdAt?.toDate ? item.createdAt.toDate().toLocaleString("id-ID") : "Baru saja";
+    const cells=[date,`${item.name||"-"}\n@${item.username||"-"}`];
+    for(const value of cells){const td=document.createElement("td");td.textContent=value;td.style.whiteSpace="pre-line";tr.append(td);}
+    const videoTd=document.createElement("td"),a=document.createElement("a");a.href=item.videoUrl;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Buka video ↗";videoTd.append(a);tr.append(videoTd);
+    const statusTd=document.createElement("td"),badge=document.createElement("span");badge.className="status "+(item.status||"pending");badge.textContent=({pending:"MENUNGGU",accepted:"DITERIMA",rejected:"DITOLAK"})[item.status]||"MENUNGGU";statusTd.append(badge);tr.append(statusTd);
+    const actionTd=document.createElement("td"),actions=document.createElement("div");actions.className="row-actions";
+    const accept=document.createElement("button");accept.className="success";accept.textContent="TERIMA";accept.onclick=()=>changeStatus(item.id,"accepted");
+    const reject=document.createElement("button");reject.className="danger";reject.textContent="TOLAK";reject.onclick=()=>changeStatus(item.id,"rejected");
+    const del=document.createElement("button");del.className="secondary";del.textContent="HAPUS";del.onclick=()=>removeApplicant(item.id);
+    actions.append(accept,reject,del);actionTd.append(actions);tr.append(actionTd);body.append(tr);
+  }
+}
+async function changeStatus(id,status) {
+  try { await updateDoc(doc(db,"applicants",id),{status}); notice("adminNotice","Status pendaftar berhasil diperbarui.",true); }
+  catch(err){console.error(err);notice("adminNotice","Gagal mengubah status. Periksa Security Rules.");}
+}
+async function removeApplicant(id) {
+  if(!confirm("Yakin ingin menghapus data pendaftar ini?")) return;
+  try { await deleteDoc(doc(db,"applicants",id)); notice("adminNotice","Data pendaftar berhasil dihapus.",true); }
+  catch(err){console.error(err);notice("adminNotice","Gagal menghapus data.");}
+}
+$("filterStatus").addEventListener("change",renderApplicants);
+$("refreshBtn").addEventListener("click",()=>startApplicantListener());
+$("logoutBtn").addEventListener("click",()=>signOut(auth));
+$("exportBtn").addEventListener("click",()=>{
+  const quote=v=>'"'+String(v??"").replace(/"/g,'""')+'"';
+  const data=[["Waktu Daftar","Nama","Username TikTok","Link Video","Status"],...allApplicants.map(x=>[
+    x.createdAt?.toDate?x.createdAt.toDate().toLocaleString("id-ID"):"",x.name,"@"+x.username,x.videoUrl,x.status
+  ])];
+  const csv="\uFEFF"+data.map(row=>row.map(quote).join(",")).join("\r\n");
+  const blob=new Blob([csv],{type:"text/csv;charset=utf-8;"});
+  const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="pendaftar-sircle-kanjut.csv";a.click();URL.revokeObjectURL(url);
+});
+</script>
+</body></html>
